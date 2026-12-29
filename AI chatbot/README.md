@@ -115,7 +115,13 @@ AI chatbot/
 │   └── knowledge.py
 ├── data/
 │   └── college_knowledge.json
-├── legacy/
+├── chatbotmodel.h5          # Pre-existing original project artifact
+├── classes.pkl              # Pre-existing original project artifact
+├── intents.json             # Pre-existing original intent data
+├── main.py                  # Pre-existing original command-line script
+├── trainingData.py          # Pre-existing original training script
+├── words.pkl                # Pre-existing original vocabulary
+├── legacy/                  # Preserved original chatbot snapshot
 │   ├── chatbotmodel.h5
 │   ├── classes.pkl
 │   ├── intents.json
@@ -143,6 +149,8 @@ Review and update the knowledge base whenever courses, fees, admission rules, da
 ## Original ML chatbot
 
 The original TensorFlow/Keras intent-classification chatbot is preserved in `legacy/`. It uses NLTK preprocessing, a neural network, and predefined responses from an intents JSON file. It is kept for learning and comparison; Ribot's current web application does not load or run that legacy model.
+
+Some original chatbot files also remain at the `AI chatbot/` project root from the earlier project layout. They are intentionally retained rather than deleted because several script/data versions differ from the files in `legacy/`. The active Ribot application uses `app.py`, the `chatbot/` package, and the web assets; the root-level historical files are not part of its runtime.
 
 ## Limitations
 
