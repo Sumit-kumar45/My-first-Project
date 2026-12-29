@@ -1,4 +1,4 @@
-# College Enquiry Chatbot — Original ML Version
+# College Enquiry Chatbot
 
 This repository contains the original command-line college enquiry chatbot built with Python and traditional machine-learning techniques. It was created as a learning project to understand text preprocessing, intent classification, neural networks, and response selection.
 
