@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>Ribot | College Enquiry Assistant</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark">R</div><div><strong>Ribot</strong><span>COLLEGE ASSISTANT</span></div></div>
+      <div class="side-card"><span class="eyebrow">YOUR ASSISTANT</span><h2>College enquiries, made simpler.</h2><p>Ask about courses, admissions, fees, campus facilities and more.</p></div>
+      <div class="side-note"><span class="dot"></span><span>{% if ai_enabled %}AI mode configured{% else %}Knowledge-only mode{% endif %}</span></div>
+      <p class="sidebar-foot">Information should be confirmed with the college before making decisions.</p>
+    </aside>
+    <section class="chat-panel">
+      <header class="topbar"><div><span class="eyebrow">K.P.B. HINDUJA COLLEGE OF COMMERCE · MUMBAI</span><h1>How can I help you?</h1></div><span class="status"><i></i> Online locally</span></header>
+      <section id="messages" class="messages" aria-live="polite">
+        <article class="message bot"><div class="avatar">R</div><div class="bubble"><p>Hello! I'm Ribot, your college enquiry assistant. What would you like to know?</p><span class="meta">RIBOT · JUST NOW</span></div></article>
+      </section>
+      <div class="suggestions" id="suggestions"><button type="button">What courses are available?</button><button type="button">What are the admission requirements?</button><button type="button">Tell me about college facilities</button></div>
+      <form id="chat-form" class="composer"><textarea id="message-input" rows="1" maxlength="2000" placeholder="Type your question..." aria-label="Your message" required></textarea><button id="send-button" type="submit" aria-label="Send message"><span>Send</span><b>↑</b></button></form>
+      <p class="disclaimer">Ribot can make mistakes. Verify important information directly with the college.</p>
+    </section>
+  </main>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
